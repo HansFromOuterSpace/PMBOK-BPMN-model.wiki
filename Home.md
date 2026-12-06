@@ -55,7 +55,7 @@ To view, edit, or execute the `.bpmn` files in this repository, you can use any 
 ### Usage
 1. Clone the repository:
    ```bash
-   git clone https://github.com<your-username>/<your-repo-name>.git
+   git clone https://github.com/HansFromOuterSpace/PMBOK-BPMN-model
    ```
 2. Navigate to the `/models` directory and select the scaling tier matching your project profile.
 3. Open the desired `.bpmn` file in your preferred modeler to customize gateways, lanes (roles), and data objects.
