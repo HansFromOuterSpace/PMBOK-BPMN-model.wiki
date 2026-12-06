@@ -50,6 +50,8 @@ To adapt the PMBOK framework to your IT enterprise's needs, use the repository's
 * **Software Architecture & Knowledge Graphs:** Parse XML for state machines, or transform into RDF/OWL ontologies for SPARQL querying.
 * **Simulation & Auditing:** Use BPSim or Camunda Optimize for bottleneck analysis and methodology tailoring.
 
+---
+
 ## 🚀 Getting Started
 
 ### Prerequisites
